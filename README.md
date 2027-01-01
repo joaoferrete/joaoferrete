@@ -35,6 +35,7 @@ Published by [GoWorks](https://goworks.me):
 *   **[Go Lister](https://golister.app):** A real-time collaborative music app: one room, one link, and a queue everyone controls, playing in sync.
 *   **[Go Lifter](https://golifter.app):** Training, nutrition and an AI coach that proposes and never writes on its own. Native Android, [on Google Play](https://play.google.com/store/apps/details?id=com.ferrete.golifter).
 *   **[Tabli](https://tabli.goworks.me)** *(in development)*: Split a group's expenses and settle up at the end, with Pix ready. No account, local-first, end-to-end encrypted sync.
+*   **[CobogOS](https://cobogos.org)** *(in development)*: An open Android distribution in which the whole system follows one design language, with live tiles for every app. A modernized descendant of Windows Phone, built on LineageOS. [Apache 2.0](https://github.com/cobogos/cobogos).
 *   **[Copyveil](https://github.com/joaoferrete/copyveil):** A clipboard history for Linux that remembers what you copy and forgets your secrets. Rust, GTK 4, GPL-3.0.
 *   **[Lifter](https://pypi.org/project/lifter-cli/):** An AI training coach in your terminal, with Hevy and Google Fit integration.
 *   **[Lighter](https://github.com/joaoferrete/Lighter):** A simple GNOME extension that improves your video-call lighting at night by adding adjustable white borders around your screen edges.
